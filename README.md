@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/priyanshubuild/leetcode-progress/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [1046-last-stone-weight](https://github.com/priyanshubuild/leetcode-progress/tree/master/1046-last-stone-weight) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/priyanshubuild/leetcode-progress/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/priyanshubuild/leetcode-progress/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 ## Bit Manipulation
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0703-kth-largest-element-in-a-stream](https://github.com/priyanshubuild/leetcode-progress/tree/master/0703-kth-largest-element-in-a-stream) |
+| [1046-last-stone-weight](https://github.com/priyanshubuild/leetcode-progress/tree/master/1046-last-stone-weight) |
 ## Binary Tree
 |  |
 | ------- |
